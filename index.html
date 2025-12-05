@@ -1,0 +1,464 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <title>Shadman Rohan</title>
+
+    <meta name="author" content="Shadman Rohan">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      /* latin-ext */
+      @font-face {
+        font-family: 'Lato';
+        font-style: italic;
+        font-weight: 400;
+        src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAUi-qNiXg7eU0.woff2) format('woff2');
+        unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+      /* latin */
+      @font-face {
+        font-family: 'Lato';
+        font-style: italic;
+        font-weight: 400;
+        src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAXC-qNiXg7Q.woff2) format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      /* latin-ext */
+      @font-face {
+        font-family: 'Lato';
+        font-style: italic;
+        font-weight: 700;
+        src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_FQftx9897sxZ.woff2) format('woff2');
+        unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+      /* latin */
+      @font-face {
+        font-family: 'Lato';
+        font-style: italic;
+        font-weight: 700;
+        src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_Gwftx9897g.woff2) format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      /* latin-ext */
+      @font-face {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 400;
+        src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2) format('woff2');
+        unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+      /* latin */
+      @font-face {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 400;
+        src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      /* latin-ext */
+      @font-face {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 700;
+        src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N7w.woff2) format('woff2');
+        unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+      /* latin */
+      @font-face {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 700;
+        src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+
+      body {
+        background-color: #f5f5f5;
+      }
+
+      a {
+        color: #1772d0;
+        text-decoration: none;
+      }
+
+      a:focus,
+      a:hover {
+        color: #f09228;
+        text-decoration: none;
+      }
+
+      body,
+      td,
+      th,
+      tr,
+      p,
+      a {
+        font-family: 'Lato', Verdana, Helvetica, sans-serif;
+        font-size: 14px;
+      }
+
+      strong {
+        font-family: 'Lato', Verdana, Helvetica, sans-serif;
+        font-size: 14px;
+      }
+
+      h2 {
+        margin: 0;
+        font-weight: normal;
+        font-family: 'Lato', Verdana, Helvetica, sans-serif;
+        font-size: 22px;
+      }
+
+      .papertitle {
+        font-family: 'Lato', Verdana, Helvetica, sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .name {
+        padding-top: 20px;
+        margin: 0;
+        font-family: 'Lato', Verdana, Helvetica, sans-serif;
+        font-size: 32px;
+      }
+
+      .one {
+        width: 160px;
+        height: 160px;
+        position: relative;
+      }
+
+      .two {
+        width: 160px;
+        height: 160px;
+        position: absolute;
+        transition: opacity .2s ease-in-out;
+        -moz-transition: opacity .2s ease-in-out;
+        -webkit-transition: opacity .2s ease-in-out;
+      }
+
+      .fade {
+        transition: opacity .2s ease-in-out;
+        -moz-transition: opacity .2s ease-in-out;
+        -webkit-transition: opacity .2s ease-in-out;
+      }
+
+      span.highlight {
+        background-color: #ffffd0;
+      }
+
+      .project-item {
+        margin-bottom: 20px;
+      }
+
+      .project-title {
+        font-weight: 700;
+        font-size: 14px;
+        color: #1772d0;
+        margin-bottom: 5px;
+      }
+
+      .project-description {
+        font-size: 14px;
+        color: #666;
+        line-height: 1.5;
+      }
+
+      .paper-links a {
+        margin-right: 10px;
+      }
+
+      .github-icon {
+        font-size: 16px;
+        vertical-align: middle;
+      }
+
+      .img-placeholder {
+        width: 240px;
+        height: 160px;
+        background-color: #e0e0e0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #999;
+        font-size: 14px;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <tr style="padding:0px">
+        <td style="padding:0px">
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr style="padding:0px">
+              <td style="padding:2.5%;width:63%;vertical-align:middle">
+                <p class="name" style="text-align: center;">
+                  Shadman Rohan
+                </p>
+                <p>Hi, I'm Shadman Rohan.</p>
+                <p>I am currently pursuing undergrad in Computer Science and Engineering at North South University. I have some knowledge on Software Development and Machine Learning. Call me Rohan. Preferred pronoun is 'he'😊.</p>
+                <p>
+                  I work as a researcher at the <a href="https://cse.northsouth.edu/research/groups/center-for-computational-data-sciences-ccds/" target="_blank">Center for Computational & Data Sciences</a> at North South University, where I focus on Natural Language Processing, Pattern Recognition, and Machine Learning.
+                </p>
+                <p>
+                  My research interests include Natural Language Processing, Pattern Recognition, and Machine Learning. I have primarily worked on sequence-to-sequence conversion and sequence tagging problems.
+                </p>
+                <p style="text-align:center">
+                  <a href="mailto:shadman.rohan@northsouth.edu">Email</a> &nbsp;/&nbsp;
+                  <a href="https://scholar.google.com/citations?user=PyZTLvsAAAAJ&hl=en">Google Scholar</a> &nbsp;/&nbsp;
+                  <a href="https://github.com/shadman-rohan">GitHub</a> &nbsp;/&nbsp;
+                  <a href="https://linkedin.com/in/shadman-rohan">LinkedIn</a>
+                </p>
+              </td>
+              <td style="padding:2.5%;width:40%;max-width:40%">
+                <a href="images/profile.jpg"><img style="width:100%;max-width:100%;object-fit: cover; height: 300px; border-radius: 10px;" alt="profile photo" src="images/profile.jpg" class="hoverZoomLink"></a>
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+              <tr>
+              <td style="padding:20px;width:100%;vertical-align:middle">
+                <h2>Research</h2>
+                <p>Currently I am looking into applications of Deep Learning in Computer Vision and Natural Language Processing. I have primarily worked on sequence-to-sequence conversion and sequence tagging problems.</p>
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+
+            <tr>
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <img src="images/bea2025.png" alt="bea2025" height="160" width="240">
+              </td>
+              <td width="75%" valign="middle">
+                <a href="https://arxiv.org/abs/2506.01817">
+                  <span class="papertitle">BD at BEA 2025 Shared Task: MPNet Ensembles for Pedagogical Mistake Identification and Localization in AI Tutor Responses</span>
+                </a>
+                <br>
+                <strong>S Rohan</strong>, IS Apan, MI Shochcho, M Fahim, MAU Rahman, AKM Rahman, et al.
+                <br>
+                <em>arXiv preprint</em>, 2025
+                <br>
+                <div class="paper-links">
+                  <a href="https://arxiv.org/abs/2506.01817">manuscript</a>
+                  <a href="#" title="Code"><i class="fab fa-github github-icon"></i> code</a>
+                </div>
+                <p>This paper presents our system for the BEA 2025 Shared Task on pedagogical mistake identification and localization in AI tutor responses using MPNet ensembles.</p>  
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <img src="images/pace.png" alt="pace" width="240">
+              </td>
+              <td width="75%" valign="middle">
+                <a href="https://dl.acm.org/doi/abs/10.1145/3613905.3651102">
+                  <span class="papertitle">Improving User Engagement and Learning Outcomes in LLM-Based Python Tutor: A Study of PACE</span>
+                </a>
+                <br>
+                MI Shochcho, MAU Rahman, <strong>S Rohan</strong>, A Islam, H Heickal, et al.
+                <br>
+                <em>CHI Conference on Human Factors in Computing Systems (Extended Abstracts)</em>, 2025
+                <br>
+                <div class="paper-links">
+                  <a href="https://dl.acm.org/doi/abs/10.1145/3613905.3651102">manuscript</a>
+                  <a href="#" title="Code"><i class="fab fa-github github-icon"></i> code</a>
+                </div>
+                <p>This study examines user engagement and learning outcomes in an LLM-based Python tutoring system called PACE.</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <img src="images/ocr.png" alt="ocr" width="240">
+              </td>
+              <td width="75%" valign="middle">
+                <a href="https://link.springer.com/article/10.1007/s10032-023-00446-7">
+                  <span class="papertitle">A multifaceted evaluation of representation of graphemes for practically effective Bangla OCR</span>
+                </a>
+                <br>
+                K Roy, MS Hossain, PK Saha, <strong>S Rohan</strong>, I Ashrafi, IM Rezwan, F Rahman, BM M Hossain, A Kabir, N Mohammed
+                <br>
+                <em>International Journal on Document Analysis and Recognition (IJDAR)</em>, 2024
+                <br>
+                <div class="paper-links">
+                  <a href="https://link.springer.com/article/10.1007/s10032-023-00446-7">manuscript</a>
+                  <a href="#" title="Code"><i class="fab fa-github github-icon"></i> code</a>
+                </div>
+                <p>The paper addresses the challenge of Bangla OCR by proposing two novel grapheme representation methods that enhance the recognition of diverse conjunct characters using a Convolutional Recurrent Neural Network architecture.</p>  
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <img src="images/bencoref.png" alt="bencoref" width="240">
+              </td>
+              <td width="75%" valign="middle">
+                <a href="https://aclanthology.org/2023.law-1.11/">
+                  <span class="papertitle">BenCoref: A multi-domain dataset of nominal phrases and pronominal reference annotations</span>
+                </a>
+                <br>
+                <strong>S Rohan</strong>, M Hossain, M Rashid, N Mohammed
+                <br>
+                <em>Proceedings of the 17th Linguistic Annotation Workshop (LAW-XVII)</em>, 2023
+                <br>
+                <div class="paper-links">
+                  <a href="https://aclanthology.org/2023.law-1.11/">manuscript</a>
+                  <a href="#" title="Code"><i class="fab fa-github github-icon"></i> code</a>
+                </div>
+                <p>This paper introduces BenCoref, a multi-domain dataset for Bengali coreference resolution containing annotations for nominal phrases and pronominal references.</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <img src="images/keyboard.png" alt="keyboard" width="240">
+              </td>
+              <td width="75%" valign="middle">
+                <a href="https://link.springer.com/chapter/10.1007/978-981-19-0011-2_15">
+                  <span class="papertitle">Analysis of Bangla Keyboard Layouts based on Keystroke Dynamics</span>
+                </a>
+                <br>
+                <strong>S Rohan</strong>, K Roy, PK Saha, S Hossain, F Rahman, N Mohammed
+                <br>
+                <em>Intelligent Systems and Sustainable Computing: Proceedings of ICISSC 2021</em>, 2022
+                <br>
+                <div class="paper-links">
+                  <a href="https://link.springer.com/chapter/10.1007/978-981-19-0011-2_15">manuscript</a>
+                  <a href="#" title="Code"><i class="fab fa-github github-icon"></i> code</a>
+                </div>
+                <p>The paper proposes a quantitative data-driven approach to evaluate Bangla keyboard layouts providing a foundation for further research on keyboard design.</p>
+              </td>
+            </tr>
+
+          </tbody></table>
+
+          
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:20px;width:100%;vertical-align:middle">
+                <h2>Coding Projects</h2>
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+            <tr>
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <div class="img-placeholder">Project Image</div>
+              </td>
+              <td width="75%" valign="middle">
+                <a href="#">
+                  <span class="papertitle">Project 1: [Project Name]</span>
+                </a>
+                <br>
+                <em>Technologies: Python, TensorFlow, etc.</em>
+                <br>
+                <div class="paper-links">
+                  <a href="#" title="GitHub Repository"><i class="fab fa-github github-icon"></i> code</a>
+                  <a href="#" title="Live Demo">demo</a>
+                </div>
+                <p>Brief description of your project. What problem does it solve? What technologies did you use? What are the key features?</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <div class="img-placeholder">Project Image</div>
+              </td>
+              <td width="75%" valign="middle">
+                <a href="#">
+                  <span class="papertitle">Project 2: [Project Name]</span>
+                </a>
+                <br>
+                <em>Technologies: React, Node.js, etc.</em>
+                <br>
+                <div class="paper-links">
+                  <a href="#" title="GitHub Repository"><i class="fab fa-github github-icon"></i> code</a>
+                  <a href="#" title="Live Demo">demo</a>
+                </div>
+                <p>Brief description of your project. What problem does it solve? What technologies did you use? What are the key features?</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <div class="img-placeholder">Project Image</div>
+              </td>
+              <td width="75%" valign="middle">
+                <a href="#">
+                  <span class="papertitle">Project 3: [Project Name]</span>
+                </a>
+                <br>
+                <em>Technologies: Django, PostgreSQL, etc.</em>
+                <br>
+                <div class="paper-links">
+                  <a href="#" title="GitHub Repository"><i class="fab fa-github github-icon"></i> code</a>
+                  <a href="#" title="Live Demo">demo</a>
+                </div>
+                <p>Brief description of your project. What problem does it solve? What technologies did you use? What are the key features?</p>
+              </td>
+            </tr>
+
+          </tbody></table>
+
+          <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
+            <tr>
+              <td>
+                <h2>Academic Interests</h2>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding-top: 0px;padding-bottom: 15px;padding-right: 0px;">
+                Currently I am looking into applications of Deep Learning in Computer Vision and Natural Language Processing. I have primarily worked on sequence-to-sequence conversion and sequence tagging problems.
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
+            <tr>
+              <td>
+                <h2>Professional Interests</h2>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding-top: 0px;padding-bottom: 0px;padding-right: 0px;">
+                I would like to work on projects that has potential for big impact. I am an ideal fit in any team working on data driven products.
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
+            <tr>
+              <td>
+                <h2>Hobbies</h2>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding-top: 0px;padding-bottom: 0px;padding-right: 0px;">
+                I like gaming, watching sit-coms, movies and cartoons. I also enjoy teaching and learning new things.
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:0px">
+                <br>
+                <p style="text-align:right;font-size:small;">
+                  Website template by <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
+                </p>
+              </td>
+            </tr>
+          </tbody></table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
+
